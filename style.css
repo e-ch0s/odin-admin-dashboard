@@ -1,0 +1,299 @@
+body {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 5fr;
+    font-family: "Roboto", sans-serif
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    background-color: lightskyblue;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+}
+
+h1 {
+    margin: 0;
+    align-self: center;
+}
+
+.dashboard{
+    padding-top: 10px;
+}
+.sidebar > div, 
+.sidebar li {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+}
+
+.sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar img {
+    justify-self: center;
+    align-self: center;
+    filter: invert(1);
+}
+
+.header {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.content {
+    grid-column: 2;
+    grid-row: 2;
+    background-color: lightgrey;
+}
+
+.dashboard img {
+    display: flex;
+    width: 50px;
+}
+
+ul {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+}
+
+.icon {
+    width: 25px;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+label {
+    display: none;
+}
+
+form {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+input {
+    flex: 1 0 auto;
+    height: 20px;
+    border-radius: 10px;
+    background-color: lightgrey;
+    border: none;
+}
+
+.greeting {
+    grid-column: 1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    grid-template-rows: 1fr 2fr;
+}
+
+.greeting img {
+    object-fit: cover;
+    width: 75px;
+    height: 75px;
+    grid-column: 1;
+    grid-row: 1 / -1;
+    border: 1px black solid;
+    border-radius: 50%;
+}
+
+.greeting .name {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.user {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.pfp {
+    object-fit: cover;
+    width: 40px;
+    height: 40px;
+    border: 1px black solid;
+    border-radius: 50%;
+}
+
+
+.post {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post div {
+    background-color: lightskyblue;
+    border-radius: 30px;
+    height: 30px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px 1fr;
+    grid-column: 1;
+    grid-row: 1 / -1;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 20px;
+    gap: 15px;
+}
+
+.projects {
+    grid-column: 1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.project {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    border-left: darkgoldenrod 5px solid;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    flex: 1;
+}
+
+h2,
+h3,
+h4,
+p {
+    margin: 0;
+}
+
+h2 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.feedback {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.announcements {
+    grid-column: 2;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px repeat(3, 1fr);
+}
+
+.announcement {
+    background-color: white;
+    padding: 20px;
+}
+
+.announcement p {
+    font-size: 10px;
+}
+
+.announcement:first-of-type,
+.trend:first-of-type {
+    border-radius: 10px 10px 0 0;
+}
+
+.announcement:last-of-type,
+.trend:last-of-type {
+    border-radius: 0 0 10px 10px;
+}
+
+.announcement:nth-of-type(2) {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.border {
+    border-top: grey solid 1px;
+    border-bottom: grey solid 1px;
+    padding: 30px 0;
+}
+
+.trending {
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px repeat(4, 1fr);
+}
+
+.trend {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    grid-template-rows: 1fr 1fr;
+    background-color: white;
+}
+
+.trend .pfp {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    justify-self: center;
+    align-self: center;
+}
+
+.trend .name {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+    align-self: end;
+    font-weight: bold;
+}
+
+.trend .title {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+}
+
+p {
+    color: grey;
+}
+
+
+
